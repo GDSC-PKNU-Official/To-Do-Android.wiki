@@ -47,9 +47,7 @@
         - 파싱, 직렬화 공부
     - DB: Room, Realm, Firbase, ... ,
     - Rest: Retrofit, ... ,
-    - Jetpack library: 공식 라이브러리 입니다. (링크 참조)
-    
-    [](https://developer.android.com/jetpack/androidx/explorer?hl=ko)
+    - [Jetpack Library](https://developer.android.com/jetpack/androidx/explorer?hl=ko): 공식 라이브러리 입니다. (링크 참조)
     
 4. 심화
     
